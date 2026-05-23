@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "421920437306",
+    "project_id": "mobil-flow-195c5",
+    "storage_bucket": "mobil-flow-195c5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:421920437306:android:2e71296a663d7c4214f103",
+        "android_client_info": {
+          "package_name": "com.example.mobil_flow"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCEzJaNpnaTppmC6MLTSk8gUOUtr8roJuc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
